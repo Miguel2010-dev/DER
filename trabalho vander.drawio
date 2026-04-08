@@ -1,0 +1,137 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="FZxPIHzWF7Xe7x7F-HsW">
+    <mxGraphModel dx="704" dy="410" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-39" parent="1" style="align=left;overflow=fill;html=1;dropTarget=0;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:6px;text-align:center;&quot;&gt;&lt;b&gt;time&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;+ anoFundado: int&lt;br&gt;+ fundadores: string&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;+ estadio: string&lt;br&gt;+ serie: strin&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;+ posicao: int&lt;br&gt;+ tecnico: string&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;+ jogadores: string&lt;/p&gt;" vertex="1">
+          <mxGeometry height="160" width="180" x="530" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-40" parent="TeBL4-e8hYZPf3Z1uv1_-39" style="shape=component;jettyWidth=8;jettyHeight=4;" value="" vertex="1">
+          <mxGeometry height="20" relative="1" width="20" x="1" as="geometry">
+            <mxPoint x="-24" y="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-41" parent="1" style="align=left;overflow=fill;html=1;dropTarget=0;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:6px;text-align:center;&quot;&gt;&lt;b&gt;brasileirao&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;+ temporada:int&lt;br&gt;+ times: string&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;+serie:string&lt;/p&gt;" vertex="1">
+          <mxGeometry height="90" width="180" x="530" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-42" parent="TeBL4-e8hYZPf3Z1uv1_-41" style="shape=component;jettyWidth=8;jettyHeight=4;" value="" vertex="1">
+          <mxGeometry height="20" relative="1" width="20" x="1" as="geometry">
+            <mxPoint x="-24" y="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-55" edge="1" parent="1" source="TeBL4-e8hYZPf3Z1uv1_-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="323.27272727272725" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-56" edge="1" parent="1" source="TeBL4-e8hYZPf3Z1uv1_-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="TeBL4-e8hYZPf3Z1uv1_-41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-58" connectable="0" parent="TeBL4-e8hYZPf3Z1uv1_-56" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1...4" vertex="1">
+          <mxGeometry relative="1" x="-0.8339" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-59" connectable="0" parent="TeBL4-e8hYZPf3Z1uv1_-56" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1..4" vertex="1">
+          <mxGeometry relative="1" x="0.8244" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-43" parent="1" style="align=left;overflow=fill;html=1;dropTarget=0;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:6px;text-align:center;&quot;&gt;&lt;b&gt;tabelaBrasileiao&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;+ time: string&lt;br&gt;+ posição: int&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;+ pontos: int&lt;br&gt;+ gols: int&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;+ cartões: stirng&lt;br&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="120" width="180" x="233" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-44" parent="TeBL4-e8hYZPf3Z1uv1_-43" style="shape=component;jettyWidth=8;jettyHeight=4;" value="" vertex="1">
+          <mxGeometry height="20" relative="1" width="20" x="1" as="geometry">
+            <mxPoint x="-24" y="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-57" edge="1" parent="1" source="TeBL4-e8hYZPf3Z1uv1_-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="TeBL4-e8hYZPf3Z1uv1_-41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-60" connectable="0" parent="TeBL4-e8hYZPf3Z1uv1_-57" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1..38" vertex="1">
+          <mxGeometry relative="1" x="-0.8024" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-61" connectable="0" parent="TeBL4-e8hYZPf3Z1uv1_-57" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.8378" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-45" parent="1" style="align=left;overflow=fill;html=1;dropTarget=0;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:6px;text-align:center;&quot;&gt;&lt;b&gt;jogos&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;+ dia: int&lt;br&gt;+ pontos: int&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;+estadio:string&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;+time:string&lt;/p&gt;" vertex="1">
+          <mxGeometry height="90" width="180" x="233" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-46" parent="TeBL4-e8hYZPf3Z1uv1_-45" style="shape=component;jettyWidth=8;jettyHeight=4;" value="" vertex="1">
+          <mxGeometry height="20" relative="1" width="20" x="1" as="geometry">
+            <mxPoint x="-24" y="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-47" edge="1" parent="1" source="TeBL4-e8hYZPf3Z1uv1_-39" style="endArrow=diamondThin;endFill=0;endSize=24;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="TeBL4-e8hYZPf3Z1uv1_-41" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="520" y="230" as="sourcePoint" />
+            <mxPoint x="680" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-62" connectable="0" parent="TeBL4-e8hYZPf3Z1uv1_-47" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="20" vertex="1">
+          <mxGeometry relative="1" x="-0.8681" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-63" connectable="0" parent="TeBL4-e8hYZPf3Z1uv1_-47" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.5971" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-48" edge="1" parent="1" source="TeBL4-e8hYZPf3Z1uv1_-39" style="endArrow=diamondThin;endFill=0;endSize=24;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="TeBL4-e8hYZPf3Z1uv1_-43" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="370" y="460" as="sourcePoint" />
+            <mxPoint x="530" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-53" connectable="0" parent="TeBL4-e8hYZPf3Z1uv1_-48" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.5033" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-54" connectable="0" parent="TeBL4-e8hYZPf3Z1uv1_-48" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1..20" vertex="1">
+          <mxGeometry relative="1" x="-0.7316" y="1" as="geometry">
+            <mxPoint x="2" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-49" edge="1" parent="1" style="endArrow=diamondThin;endFill=0;endSize=24;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="TeBL4-e8hYZPf3Z1uv1_-45" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="620" y="290" as="sourcePoint" />
+            <mxPoint x="550" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-64" connectable="0" parent="TeBL4-e8hYZPf3Z1uv1_-49" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="20" vertex="1">
+          <mxGeometry relative="1" x="-0.839" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-65" connectable="0" parent="TeBL4-e8hYZPf3Z1uv1_-49" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1..38" vertex="1">
+          <mxGeometry relative="1" x="0.7684" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-52" edge="1" parent="1" source="TeBL4-e8hYZPf3Z1uv1_-45" style="endArrow=diamondThin;endFill=0;endSize=24;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="TeBL4-e8hYZPf3Z1uv1_-43" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="330" y="200" as="sourcePoint" />
+            <mxPoint x="490" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-66" connectable="0" parent="TeBL4-e8hYZPf3Z1uv1_-52" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1..38" vertex="1">
+          <mxGeometry relative="1" x="-0.8217" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TeBL4-e8hYZPf3Z1uv1_-67" connectable="0" parent="TeBL4-e8hYZPf3Z1uv1_-52" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1..4" vertex="1">
+          <mxGeometry relative="1" x="0.4724" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
